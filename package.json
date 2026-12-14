@@ -13,7 +13,7 @@
   },
   "dependencies": {
     "@iconify-json/mdi": "1.2.3",
-    "@iconify-json/simple-icons": "1.2.106",
+    "@iconify-json/simple-icons": "1.2.107",
     "@nuxt/ui-pro": "3.3.7"
   },
   "devDependencies": {
@@ -22,7 +22,7 @@
     "@nuxt/image": "2.2.1",
     "@nuxtjs/fontaine": "0.5.0",
     "@nuxtjs/mdc": "0.23.5",
-    "eslint": "10.16.0",
+    "eslint": "10.17.0",
     "nuxt": "4.7.1",
     "nuxt-single-html": "0.2.0",
     "tailwindcss": "4.3.5",
